@@ -1,12 +1,26 @@
 # medical-device-product
 
-Medical device product.
+A product concept for easier, safer ear wax removal and relief from ear itching caused by wax build-up.
 
-> Status: Early development. Product details are to be confirmed.
+> Status: Early concept. Design, intended users and claims are to be confirmed.
 
-## Overview
+## Problem
 
-TODO: Describe what the device does, who it is for, and the problem it solves.
+Ear wax build-up can cause itching, discomfort and a blocked feeling. People often use cotton buds or sharp household objects, which can push wax deeper, irritate the ear canal, or injure the ear.
+
+## Concept
+
+A home-use ear care device designed to help remove visible, reachable ear wax gently and easily, without deep insertion into the ear canal.
+
+Design principles for the concept:
+
+- **Shallow and depth-limited** — the tip should not be able to reach deep into the ear canal.
+- **Soft, rounded contact surfaces** — no sharp edges against the ear canal.
+- **Easy to clean or replace tips** — to reduce hygiene and infection risk.
+- **Clear stop guidance** — stop if there is pain, bleeding, discharge, dizziness, hearing loss, or suspected infection, and seek medical care.
+- **No disease-treatment claims** — itching can have causes other than wax, such as infection or skin conditions. This concept does not diagnose or treat those causes.
+
+TODO: Confirm the removal method (for example camera-guided, suction, irrigation, or a soft mechanical tip), target users, and price range.
 
 ## Repository structure
 
@@ -19,13 +33,9 @@ TODO: Describe what the device does, who it is for, and the problem it solves.
 └── tests/      Test plans, test cases and verification records
 ```
 
-## Getting started
-
-TODO: Add setup, build and run instructions once the hardware and software stacks are chosen.
-
 ## Safety
 
-This project is under development and is not a certified medical device. Do not use it for diagnosis, treatment or patient care unless and until it has completed the required verification, validation and regulatory approvals for its intended use.
+This project is under development and is not a certified medical device. Do not use prototypes for diagnosis, treatment or patient care. Ear pain, discharge, bleeding, sudden hearing loss, dizziness, a perforated eardrum, ear tubes, or recent ear surgery need assessment by a qualified clinician or ENT specialist.
 
 ## Contributing
 
