@@ -1,6 +1,6 @@
 # medical-device-product
 
-A product concept for easier, safer ear wax removal and relief from ear itching caused by wax build-up.
+A camera-guided ear cleaner concept for easier, safer ear wax removal and relief from ear itching caused by wax build-up.
 
 > Status: Early concept. Design, intended users and claims are to be confirmed.
 
@@ -10,17 +10,19 @@ Ear wax build-up can cause itching, discomfort and a blocked feeling. People oft
 
 ## Concept
 
-A home-use ear care device designed to help remove visible, reachable ear wax gently and easily, without deep insertion into the ear canal.
+A home-use, camera-guided ear cleaner: a small camera and LED at the tip stream a live view to a phone app, while a soft, depth-limited scoop tip helps remove visible, reachable wax gently — without deep insertion into the ear canal.
 
-Design principles for the concept:
+Design principles:
 
-- **Shallow and depth-limited** — the tip should not be able to reach deep into the ear canal.
-- **Soft, rounded contact surfaces** — no sharp edges against the ear canal.
-- **Easy to clean or replace tips** — to reduce hygiene and infection risk.
-- **Clear stop guidance** — stop if there is pain, bleeding, discharge, dizziness, hearing loss, or suspected infection, and seek medical care.
-- **No disease-treatment claims** — itching can have causes other than wax, such as infection or skin conditions. This concept does not diagnose or treat those causes.
+- **See before you scoop** — live camera view on the phone for guidance
+- **Shallow and depth-limited** — the tip should not be able to reach deep into the ear canal
+- **Soft, rounded contact surfaces** — no sharp edges against the ear canal
+- **Easy to clean or replace tips** — to reduce hygiene and infection risk
+- **Clear stop guidance** — stop if there is pain, bleeding, discharge, dizziness, hearing loss, or suspected infection, and seek medical care
+- **No disease-treatment claims** — itching can have causes other than wax, such as infection or skin conditions. This concept does not diagnose or treat those causes
+- **Private by default** — ear images stream locally to the user's phone, with no cloud upload by default
 
-TODO: Confirm the removal method (for example camera-guided, suction, irrigation, or a soft mechanical tip), target users, and price range.
+TODO: Confirm target users, phone platforms, battery/charging, and price range. See [docs/architecture.md](docs/architecture.md) for the draft architecture.
 
 ## Repository structure
 
