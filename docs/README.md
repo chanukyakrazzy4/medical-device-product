@@ -1,5 +1,6 @@
 # Documentation
 
+- [Roadmap](../ROADMAP.md) — phases and GitHub issues
 - [Requirements](requirements.md) — intended use, users and product requirements
 - [Architecture](architecture.md) — system overview and design decisions
 - [Risk and safety](risk-and-safety.md) — hazards, risks and mitigations
